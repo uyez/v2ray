@@ -15,7 +15,7 @@
 
 5、科学上网客户端：
 - Android [v2rayNG >>](https://github.com/2dust/v2rayNG/releases/latest)
-- iOS [Shadowrocket >>](https://github.com/kjfx/AppleID)
+- iOS [Shadowrocket >>](https://kjvm.github.io/AppleID)
 - Windows [v2rayN >>](https://github.com/2dust/v2rayN/releases/latest)
 - Mac Shadowrocket 需[注册美区 Apple ID](https://github.com/kjfx/AppleID) 在 App Store 下载
 
