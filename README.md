@@ -26,7 +26,5 @@
 V2ray搭建视频教程：▶ https://youtu.be/D5pANW0Bv08
 
 
-## 选择VPS步骤：
-<img src="https://raw.githubusercontent.com/kjfx/v2ray1/refs/heads/main/vps%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%80%89%E6%8B%A9%E8%AF%B4%E6%98%8E.png" />
 
 
